@@ -1,4 +1,4 @@
-package Practice.SortingPrac;
+package MyPractice.SortingPrac;
 
 public class Bubble 
 {

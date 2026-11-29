@@ -1,5 +1,5 @@
 
-package Practice;
+package MyPractice;
 
 public class FindMax 
 {

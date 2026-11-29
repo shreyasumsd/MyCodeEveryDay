@@ -1,4 +1,4 @@
-package Practice;
+package MyPractice;
 
 import java.util.*; 
 

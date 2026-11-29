@@ -1,4 +1,4 @@
-package Practice.Loops;
+package MyPractice.Loops;
 
 public class loopsPrac 
 {

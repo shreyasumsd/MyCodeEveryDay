@@ -1,4 +1,4 @@
-package Practice.ConditionalStatement;
+package MyPractice.ConditionalStatement;
 import java.util.Scanner;
 
 public class Grading 
