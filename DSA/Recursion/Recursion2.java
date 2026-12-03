@@ -6,10 +6,12 @@ public class Recursion2
 {
     static int fib(int n) 
     {
-        if (n == 0) {
+        if (n == 0) 
+        {
             return 0;
         }
-        if (n == 1) {
+        if (n == 1) 
+        {
             return 1;
         }
         int onePrev=fib(n - 1);
@@ -50,8 +52,10 @@ public class Recursion2
         recursivePrint(count-1);
     }
 
-    static int stepWays(int n) {
-        if (n<=1){
+    static int stepWays(int n) 
+    {
+        if (n<=1)
+        {
             return n;
         }
         int onePrev=stepWays(n - 1);
