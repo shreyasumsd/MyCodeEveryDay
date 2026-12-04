@@ -2,11 +2,11 @@ package DSA.SearchingAlgorithms;
 
 public class Linear_search 
 {
-    public void findElement(int[] nums, int key)
+    public void findElement(int[] arr, int key)
     {
-        for(int i = 0; i < nums.length; i++)
+        for(int i = 0; i < arr.length; i++)
         {
-            if(key == nums[i])
+            if(key == arr[i])
             {
                 System.out.println("Element is found at index: " + i);
                 break;
