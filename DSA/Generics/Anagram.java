@@ -30,7 +30,7 @@ public class Anagram
         for (int i = 0; i < str2.length(); i++)
         {
             char ch = str2.charAt(i);
-
+            
             if (!map.containsKey(ch))
             {
                 return false;

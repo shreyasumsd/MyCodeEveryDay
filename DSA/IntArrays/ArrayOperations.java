@@ -24,7 +24,7 @@ public class ArrayOperations
             System.out.println("Array is full");
             return;
         }
-        else 
+        else
         {
             array[rightIndex] = value;
             rightIndex ++;
